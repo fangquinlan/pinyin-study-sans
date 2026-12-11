@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.ttf binary
+*.otf binary
+*.zip binary
+*.gz binary
+*.png binary
+*.gif binary

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+/corpus/
+/data/generated/
+/output/*
+!/output/PinyinStudySans-Regular.ttf
+/sources/PolyBench/
+/sources/CVTE-poly/
+/sources/RegionalRepertoires/*
+!/sources/RegionalRepertoires/SOURCES.md
+!/sources/RegionalRepertoires/Unihan.zip
+/现汉7.txt
+/漢語大字典 (2010).txt
+/汉语大词典.txt
